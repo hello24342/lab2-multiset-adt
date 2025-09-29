@@ -148,7 +148,7 @@ class BST:
         else:
             self._right.delete(item)
 
-    def delete_root(self) -> None:
+def delete_root(self) -> None:
         """Remove the root of this tree.
 
         Precondition: this tree is *non-empty*.
